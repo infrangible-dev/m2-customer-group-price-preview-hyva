@@ -1,0 +1,44 @@
+{
+    "name": "infrangible/m2-customer-group-price-preview-hyva",
+    "description": "Shows the price preview of Customer Group Price Preview next to the price in stores with the Hyvä theme.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "keywords": [
+        "Magento",
+        "Magento 2",
+        "Adobe Commerce",
+        "Hyvä",
+        "Customer groups",
+        "Prices",
+        "Hyvä support for Customer Group Price Preview"
+    ],
+    "homepage": "https://www.infrangible.dev/modules/customer-group-price-preview-hyva",
+    "authors": [
+        {
+            "name": "Andreas Knollmann",
+            "email": "a.knollmann@infrangible.dev",
+            "homepage": "https://www.infrangible.dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "hyva-themes/magento2-compat-module-fallback": "~1.1.0",
+        "hyva-themes/magento2-theme-module": "~1.3.11||~1.4.0||~1.5.0",
+        "infrangible/m2-customer-group-price-preview": "~1.1.0",
+        "infrangible/m2-foundation": "~3.0.1",
+        "magento/framework": "~103.0.6"
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
+    },
+    "autoload": {
+        "files": [
+            "src/registration.php"
+        ],
+        "psr-4": {
+            "Infrangible\\CustomerGroupPricePreviewHyva\\": "src"
+        }
+    }
+}
